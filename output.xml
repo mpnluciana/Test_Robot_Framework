@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.2.2 (Python 3.13.3 on win32)" generated="2025-08-28T10:39:57.086905" rpa="false" schemaversion="5">
+<suite id="s1" name="Preenchimento Correto" source="c:\Users\crist\Desktop\lu_QA\curso_robot\testes\preenchimento_correto.robot">
+<test id="s1-t1" name="Verificar se ao preencher os campos do formulário corretamente os dados são inseridos na lista e se um novo card será criado no time esperado" line="9">
+<kw name="Dado que eu acesse o Organo" owner="setup_teardown" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-28T10:39:58.098825" level="INFO">Opening browser 'Chrome' to base url 'http://localhost:3000/'.</msg>
+<msg time="2025-08-28T10:40:05.222518" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-3.png"&gt;&lt;img src="selenium-screenshot-3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-08-28T10:40:05.223824" level="FAIL">WebDriverException: Message: unknown error: net::ERR_CONNECTION_REFUSED
+  (Session info: chrome=139.0.7258.154)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7e8283d85+79397]
+	GetHandleVerifier [0x0x7ff7e8283de0+79488]
+	(No symbol) [0x0x7ff7e802c0fa]
+	(No symbol) [0x0x7ff7e8028ea0]
+	(No symbol) [0x0x7ff7e8019cb9]
+	(No symbol) [0x0x7ff7e801ba71]
+	(No symbol) [0x0x7ff7e8019fd6]
+	(No symbol) [0x0x7ff7e8019a36]
+	(No symbol) [0x0x7ff7e80196fa]
+	(No symbol) [0x0x7ff7e80172cb]
+	(No symbol) [0x0x7ff7e8017b4c]
+	(No symbol) [0x0x7ff7e80300aa]
+	(No symbol) [0x0x7ff7e80d40ee]
+	(No symbol) [0x0x7ff7e80ab19a]
+	(No symbol) [0x0x7ff7e80d3344]
+	(No symbol) [0x0x7ff7e80aaf73]
+	(No symbol) [0x0x7ff7e80741b1]
+	(No symbol) [0x0x7ff7e8074f43]
+	GetHandleVerifier [0x0x7ff7e854e1ed+3005069]
+	GetHandleVerifier [0x0x7ff7e854831d+2980797]
+	GetHandleVerifier [0x0x7ff7e8567e0d+3110573]
+	GetHandleVerifier [0x0x7ff7e829d6de+184190]
+	GetHandleVerifier [0x0x7ff7e82a516f+215567]
+	GetHandleVerifier [0x0x7ff7e828c974+115220]
+	GetHandleVerifier [0x0x7ff7e828cb29+115657]
+	GetHandleVerifier [0x0x7ff7e8273268+11016]
+	BaseThreadInitThunk [0x0x7ffbc33e259d+29]
+	RtlUserThreadStart [0x0x7ffbc436af78+40]
+</msg>
+<arg>url=http://localhost:3000/</arg>
+<arg>browser=Chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2025-08-28T10:39:58.097831" elapsed="7.145949">WebDriverException: Message: unknown error: net::ERR_CONNECTION_REFUSED
+  (Session info: chrome=139.0.7258.154)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7e8283d85+79397]
+	GetHandleVerifier [0x0x7ff7e8283de0+79488]
+	(No symbol) [0x0x7ff7e802c0fa]
+	(No symbol) [0x0x7ff7e8028ea0]
+	(No symbol) [0x0x7ff7e8019cb9]
+	(No symbol) [0x0x7ff7e801ba71]
+	(No symbol) [0x0x7ff7e8019fd6]
+	(No symbol) [0x0x7ff7e8019a36]
+	(No symbol) [0x0x7ff7e80196fa]
+	(No symbol) [0x0x7ff7e80172cb]
+	(No symbol) [0x0x7ff7e8017b4c]
+	(No symbol) [0x0x7ff7e80300aa]
+	(No symbol) [0x0x7ff7e80d40ee]
+	(No symbol) [0x0x7ff7e80ab19a]
+	(No symbol) [0x0x7ff7e80d3344]
+	(No symbol) [0x0x7ff7e80aaf73]
+	(No symbol) [0x0x7ff7e80741b1]
+	(No symbol) [0x0x7ff7e8074f43]
+	GetHandleVerifier [0x0x7ff7e854e1ed+3005069]
+	GetHandleVerifier [0x0x7ff7e854831d+2980797]
+	GetHandleVerifier [0x0x7ff7e8567e0d+3110573]
+	GetHandleVerifier [0x0x7ff7e829d6de+184190]
+	GetHandleVerifier [0x0x7ff7e82a516f+215567]
+	GetHandleVerifier [0x0x7ff7e828c974+115220]
+	GetHandleVerifier [0x0x7ff7e828cb29+115657]
+	GetHandleVerifier [0x0x7ff7e8273268+11016]
+	BaseThreadInitThunk [0x0x7ffbc33e259d+29]
+	RtlUserThreadStart [0x0x7ffbc436af78+40]
+</status>
+</kw>
+<status status="FAIL" start="2025-08-28T10:39:58.094535" elapsed="7.150180">WebDriverException: Message: unknown error: net::ERR_CONNECTION_REFUSED
+  (Session info: chrome=139.0.7258.154)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7e8283d85+79397]
+	GetHandleVerifier [0x0x7ff7e8283de0+79488]
+	(No symbol) [0x0x7ff7e802c0fa]
+	(No symbol) [0x0x7ff7e8028ea0]
+	(No symbol) [0x0x7ff7e8019cb9]
+	(No symbol) [0x0x7ff7e801ba71]
+	(No symbol) [0x0x7ff7e8019fd6]
+	(No symbol) [0x0x7ff7e8019a36]
+	(No symbol) [0x0x7ff7e80196fa]
+	(No symbol) [0x0x7ff7e80172cb]
+	(No symbol) [0x0x7ff7e8017b4c]
+	(No symbol) [0x0x7ff7e80300aa]
+	(No symbol) [0x0x7ff7e80d40ee]
+	(No symbol) [0x0x7ff7e80ab19a]
+	(No symbol) [0x0x7ff7e80d3344]
+	(No symbol) [0x0x7ff7e80aaf73]
+	(No symbol) [0x0x7ff7e80741b1]
+	(No symbol) [0x0x7ff7e8074f43]
+	GetHandleVerifier [0x0x7ff7e854e1ed+3005069]
+	GetHandleVerifier [0x0x7ff7e854831d+2980797]
+	GetHandleVerifier [0x0x7ff7e8567e0d+3110573]
+	GetHandleVerifier [0x0x7ff7e829d6de+184190]
+	GetHandleVerifier [0x0x7ff7e82a516f+215567]
+	GetHandleVerifier [0x0x7ff7e828c974+115220]
+	GetHandleVerifier [0x0x7ff7e828cb29+115657]
+	GetHandleVerifier [0x0x7ff7e8273268+11016]
+	BaseThreadInitThunk [0x0x7ffbc33e259d+29]
+	RtlUserThreadStart [0x0x7ffbc436af78+40]
+</status>
+</kw>
+<kw name="Fechar o navegador" owner="setup_teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-08-28T10:40:05.248529" elapsed="2.320751"/>
+</kw>
+<status status="PASS" start="2025-08-28T10:40:05.246763" elapsed="2.323316"/>
+</kw>
+<status status="FAIL" start="2025-08-28T10:39:58.091918" elapsed="9.479248">Setup failed:
+WebDriverException: Message: unknown error: net::ERR_CONNECTION_REFUSED
+  (Session info: chrome=139.0.7258.154)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7e8283d85+79397]
+	GetHandleVerifier [0x0x7ff7e8283de0+79488]
+	(No symbol) [0x0x7ff7e802c0fa]
+	(No symbol) [0x0x7ff7e8028ea0]
+	(No symbol) [0x0x7ff7e8019cb9]
+	(No symbol) [0x0x7ff7e801ba71]
+	(No symbol) [0x0x7ff7e8019fd6]
+	(No symbol) [0x0x7ff7e8019a36]
+	(No symbol) [0x0x7ff7e80196fa]
+	(No symbol) [0x0x7ff7e80172cb]
+	(No symbol) [0x0x7ff7e8017b4c]
+	(No symbol) [0x0x7ff7e80300aa]
+	(No symbol) [0x0x7ff7e80d40ee]
+	(No symbol) [0x0x7ff7e80ab19a]
+	(No symbol) [0x0x7ff7e80d3344]
+	(No symbol) [0x0x7ff7e80aaf73]
+	(No symbol) [0x0x7ff7e80741b1]
+	(No symbol) [0x0x7ff7e8074f43]
+	GetHandleVerifier [0x0x7ff7e854e1ed+3005069]
+	GetHandleVerifier [0x0x7ff7e854831d+2980797]
+	GetHandleVerifier [0x0x7ff7e8567e0d+3110573]
+	GetHandleVerifier [0x0x7ff7e829d6de+184190]
+	GetHandleVerifier [0x0x7ff7e82a516f+215567]
+	GetHandleVerifier [0x0x7ff7e828c974+115220]
+	GetHandleVerifier [0x0x7ff7e828cb29+115657]
+	GetHandleVerifier [0x0x7ff7e8273268+11016]
+	BaseThreadInitThunk [0x0x7ffbc33e259d+29]
+	RtlUserThreadStart [0x0x7ffbc436af78+40]
+</status>
+</test>
+<status status="FAIL" start="2025-08-28T10:39:57.098050" elapsed="10.481519"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Preenchimento Correto" id="s1" pass="0" fail="1" skip="0">Preenchimento Correto</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
